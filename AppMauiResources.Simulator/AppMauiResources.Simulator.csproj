@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenSilver.Simulator" Version="3.3.0-private-2025-08-07-163918" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AppMauiResources\AppMauiResources.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,20 @@
+﻿<Page x:Class="AppMauiResources.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:AppMauiResources"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      mc:Ignorable="d"
+      Foreground="{DynamicResource Theme_TextBrush}">
+
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="background/snow drifts.png"/>
+        </Grid.Background>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Image Source="icons/appicon.png" Width="100" />
+            <Image Source="icons/app icon.png" Width="200" Margin="0 -20 0 -35" />
+            <Image Source="icons/with space/app icon.png" Width="300" />
+        </StackPanel>
+    </Grid>
+</Page>

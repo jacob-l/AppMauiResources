@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:os="http://opensilver.net/maui"
+             xmlns:local="clr-namespace:AppMauiResources.MauiHybrid"
+             x:Class="AppMauiResources.MauiHybrid.MainPage">
+
+    <os:OpenSilverBlazorWebView x:Name="blazorWebView" HostPage="wwwroot/index.html">
+        <os:OpenSilverBlazorWebView.RootComponents>
+            <RootComponent Selector="#app" ComponentType="{x:Type local:Components.Routes}" />
+        </os:OpenSilverBlazorWebView.RootComponents>
+    </os:OpenSilverBlazorWebView>
+
+</ContentPage>
